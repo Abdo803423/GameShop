@@ -1,0 +1,23 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: #111;
+}
+.container{
+    display: flex;
+    gap: 3px;
+}
+.container img{
+    width: 130px;
+    height: 500px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: 3s ease;
+}
+.container img:hover{
+    width: 250px;
+}
